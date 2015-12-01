@@ -53,6 +53,23 @@ SUCK.TESTLAB
 [recon-ng][SUCK][reverse_resolve] > use discovery/info_disclosure/interesting_files
 [recon-ng][SUCK][interesting_files] > run
 
+[recon-ng][SUCK][interesting_files] > use recon/domains-contacts/whois_pocs
+[recon-ng][SUCK][whois_pocs] > run
+
+[recon-ng][SUCK][whois_pocs] > use recon/domains-contacts/pgp_search
+[recon-ng][SUCK][pgp_search] > run
+
+recon-ng][SUCK][pgp_search] > use recon/contacts-credentials/hibp_paste
+[recon-ng][SUCK][hibp_paste] > run
+
+[recon-ng][SUCK] > use reporting/html
+[recon-ng][SUCK][html] > set CREATOR HP2
+CREATOR => HP2
+[recon-ng][SUCK][html] > set CUSTOMER HP2
+CUSTOMER => HP2
+[recon-ng][SUCK][html] > run
+[*] Report generated at '/root/.recon-ng/workspaces/default/results.html'.
+
 
 
 
