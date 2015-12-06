@@ -208,3 +208,43 @@ Dictionary was successfully generated and saved to data/industries/TrendMicro/Tr
 Press enter to continue...
 
 ```
+
+# BRUTESCRAPE
+## Installation
+```
+git clone https://github.com/cheetz/brutescrape.git /opt/brutescrape
+```
+## Start
+```
+/opt/brutescrape# vim sites.scrape 
+/opt/brutescrape# python brutescrape.py 
+```
+
+# Using Compromised Lists
+## Adobe password checker
+```
+git clone https://github.com/cheetz/adobe_password_checker.git /opt/adobe_password_checker
+```
+## Possible source (Adobe)
+https://leakforums.net/thread-186150
+https://www.reddit.com/r/hacking/comments/1sfwiz/anyone_have_userstargz_from_adobe_leak/
+
+# Gitrob
+## Installation
+```
+git clone https://github.com/michenriksen/gitrob.git /opt/gitrob
+root@tw-samku-kali:/opt/adobe_password_checker# gem install bundler
+Fetching: bundler-1.10.6.gem (100%)
+Successfully installed bundler-1.10.6
+Parsing documentation for bundler-1.10.6
+Installing ri documentation for bundler-1.10.6
+Done installing documentation for bundler after 14 seconds
+1 gem installed
+/opt/adobe_password_checker# service postgresql start
+opt/adobe_password_checker# su postgres
+postgres@kali:/opt/adobe_password_checker$ createuser -s gitrob --pwprompt
+Enter password for new role: 
+Enter it again: 
+postgres@kali:/opt/adobe_password_checker$ createdb -O gitrob gitrob
+postgres@kali:/opt/adobe_password_checker$ exit
+```
