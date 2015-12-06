@@ -97,4 +97,114 @@ Creating password lists
 ## Installation
 ```
 https://bitbucket.org/mattinfosec/wordhound.git
+apt-get install python-setuptools
+python setup.py install
+./setup.sh
+----
+git clone https://github.com/tweepy/tweepy.git /opt/tweepy/
+cd /opt/tweepy/
+python ./setup.py install
+/usr/local/bin/pip install requests[security]
+service ntp restart
+
+
+```
+## Configuration
+```
+cd /opt/wordhound/
+root@tw-samku-kali:/opt/wordhound# vim wordhound.conf.dist 
+root@tw-samku-kali:/opt/wordhound# cp wordhound.conf.dist wordhound.conf
+```
+## Before start
+There is a bug in Main.py
+```
+Traceback (most recent call last):
+  File "Main.py", line 333, in <module>
+    main()
+  File "Main.py", line 59, in main
+    generation()
+  File "Main.py", line 141, in generation
+    industrySelected(options[choice])
+  File "Main.py", line 167, in industrySelected
+    generateCollatedDictionary(industry)
+  File "Main.py", line 184, in generateCollatedDictionary
+    lex = LE.lexengine("", "data/industries/"+industry+'/'+"CollatedDictionary.txt", False)
+TypeError: __init__() takes exactly 3 arguments (4 given)
+```
+To make it work, you have to modify the line 184 to
+``lex = LE.lexengine("data/industries/"+industry+'/'+"CollatedDictionary.txt", False)
+
+
+## Start
+```
+=== CLIENT OPTIONS ===
+
+[+] Please choose an option:
+
+1. Generate Dictionary from website.
+2. Generate Dictionary from Text file.
+3. Generate Dictionary from pdf.
+4. Generate Dictionary from twitter search term.
+5. Generate Dictionary from Reddit
+
+6. Generate aggregate client dictionary.
+1
+[-] Please enter the URL of website to be crawled:
+http://www.securepla.net
+
+=== CLIENT OPTIONS ===
+
+[+] Please choose an option:
+
+1. Generate Dictionary from website.
+2. Generate Dictionary from Text file.
+3. Generate Dictionary from pdf.
+4. Generate Dictionary from twitter search term.
+5. Generate Dictionary from Reddit
+
+6. Generate aggregate client dictionary.
+4
+[-] Please enter the search term:
+hacking
+How many tweets would you like to analyse?:(Default = 700) (Max = 700)
+700
+[+] Querying twitter for hacking
+[-] Authorizing twitter API
+[-] Twitter auth successful
+[-] Retrieving search data
+[-] Downloaded 100 tweets
+[-] Downloaded 200 tweets
+[-] Downloaded 300 tweets
+[-] Downloaded 400 tweets
+[-] Downloaded 500 tweets
+[-] Downloaded 600 tweets
+[-] Downloaded 700 tweets
+[-] Extracted ~9787 words for processing and analysis
+[-] Loaded blacklist
+[-] Loaded corpus
+[+] Would you like additional analysis to be done on gathered data in an attempt to build passphrases? (This can take a long time with big data sets 1> hour)
+y or n:
+n
+[-] Preparing datastructures for analysis
+[-] Done analysing text
+[+] Beginning trim...
+[-] 2490 unique words about to be processed
+[+] Clarification needed:
+I'm not sure if these words should be added to the dictionary. Press :
+	'0' to skip all
+	'1' to add all
+	'y' to add word
+	'n' to skip word.
+jdgw
+1
+[+] Clarification needed:
+I'm not sure if these are relevant phrases and should be added to the dictionary. Press :
+	'0' to skip all
+	'1' to add all
+	'y' to add word
+	'n' to skip word.
+[=] DICTIONARY GENERATED [=]
+Dictionary was successfully generated and saved to data/industries/TrendMicro/TrendMicro/TwitterSearchTermDictionary.txt
+Press enter to continue...
+
 ```
