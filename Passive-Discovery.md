@@ -132,7 +132,7 @@ Traceback (most recent call last):
 TypeError: __init__() takes exactly 3 arguments (4 given)
 ```
 To make it work, you have to modify the line 184 to
-``lex = LE.lexengine("data/industries/"+industry+'/'+"CollatedDictionary.txt", False)
+`lex = LE.lexengine("data/industries/"+industry+'/'+"CollatedDictionary.txt", False)`
 
 
 ## Start
