@@ -77,7 +77,9 @@ CUSTOMER => HP2
 ```
 
 # Discover Scripts
+# Installation (in Kali Linux)
 ```
 git clone https://github.com/leebaird/discover.git /opt/discover
-cd /opt/discover && ./setup.sh
+cd /opt/discover 
+./update.sh
 ```
