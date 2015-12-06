@@ -248,3 +248,18 @@ Enter it again:
 postgres@kali:/opt/adobe_password_checker$ createdb -O gitrob gitrob
 postgres@kali:/opt/adobe_password_checker$ exit
 ```
+## start
+```
+./gitrob --configure
+Do you agree to the terms of use? [y/n]: y
+ [*] Starting Gitrob configuration wizard
+ Enter PostgreSQL hostname: |localhost|  
+ Enter PostgreSQL port: 
+ Enter PostgreSQL username: gitrob
+ Enter PostgreSQL password for gitrob (masked): xxxxxxxx
+ Enter PostgreSQL database name: |gitrob| 
+ Enter GitHub access tokens (blank line to stop):
+
+```
+## Result
+` [*] Browse to http://127.0.0.1:9393/ to see results!`
