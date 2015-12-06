@@ -77,9 +77,24 @@ CUSTOMER => HP2
 ```
 
 # Discover Scripts
-# Installation (in Kali Linux)
+## Installation (in Kali Linux)
 ```
 git clone https://github.com/leebaird/discover.git /opt/discover
 cd /opt/discover 
 ./update.sh
+```
+
+# Spiderfoot
+## Installation
+```
+mkdir /opt/spiderfoot/
+download http://sourceforge.net/projects/spiderfoot/?source=typ_redirect
+pip install lxml netaddr M2Crypto cherrypy mako
+```
+
+Creating password lists
+# wordhound
+## Installation
+```
+https://bitbucket.org/mattinfosec/wordhound.git
 ```
