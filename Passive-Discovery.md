@@ -53,6 +53,10 @@ SUCK.TESTLAB
 [recon-ng][SUCK][reverse_resolve] > use discovery/info_disclosure/interesting_files
 [recon-ng][SUCK][interesting_files] > run
 
+keys add ipinfodb_api [KEY]
+[recon-ng][TM][interesting_files] > use recon/hosts-hosts/ipinfodb
+[recon-ng][TM][ipinfodb] > run
+
 [recon-ng][SUCK][interesting_files] > use recon/domains-contacts/whois_pocs
 [recon-ng][SUCK][whois_pocs] > run
 
@@ -70,8 +74,10 @@ CUSTOMER => HP2
 [recon-ng][SUCK][html] > run
 [*] Report generated at '/root/.recon-ng/workspaces/default/results.html'.
 
+```
 
-
-
-
+# Discover Scripts
+```
+git clone https://github.com/leebaird/discover.git /opt/discover
+cd /opt/discover && ./setup.sh
 ```
