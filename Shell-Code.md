@@ -5,4 +5,4 @@ http://shell-storm.org/shellcode/files/shellcode-811.php
 http://www.evanjones.ca/buffer-overflow-101.html
 
 ### Compiler options for executing on stack
-    gcc -Wl,-z,execstack execve_64.c -o execve_64
+    gcc -fno-stack-protector -Wl,-z,norelro -m32 execve_64.c -o execve_64
